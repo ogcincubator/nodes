@@ -1,156 +1,298 @@
 {
-    "type": "FeatureCollection",
-    "timestamp": "2025-01-29T09:21:34Z",
-    "features": [
-        {
-            "type": "Feature",
-            "geometry": {
-             "type": "Point",
-             "coordinates": [77.8142799,30.3530571]
-            },
-            "id": "1",
-            "properties": {
-            "name": {
-             "name": "Arts & Nerds"
-            },
-            "contactInfo": [{
-              "role": "owner",
-              "party": {
-               "contactInfo": {
+  "type": "FeatureCollection",
+  "timestamp": "2025-01-29T09:21:34Z",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1100914,
+          38.728632
+        ]
+      },
+      "id": "1",
+      "properties": {
+        "name": {
+          "name": "Arts & Nerds"
+        },
+        "contactInfo": [
+          {
+            "role": "owner",
+            "party": {
+              "contactInfo": {
                 "OnlineResource": "https://arts-nerds.org/"
-               },
-               "name": "Arts & Nerds Cultural Association"
+              },
+              "name": "Arts & Nerds Cultural Association"
+            }
+          }
+        ],
+        "hasMetadata": {
+          "href": "https://github.com/opengeospatial/developer-events/wiki/Arts-and-Nerds",
+          "rel": "describedby"
+        },
+        "validFrom": "2025-04-25T09:00:00+01:00",
+        "validTo": "2025-04-09T17:00:00+01:00",
+        "hasPayload": {
+          "usesSchema": [
+            {
+              "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
+              "rel": "describedby"
+            }
+          ],
+          "onlineResources": [
+            {
+              "description": "Website about organisation",
+              "linkage": "https://arts-nerds.org/"
+            }
+          ],
+          "locationInfo": [
+            {
+              "address": {
+                "country": "Portugal",
+                "deliveryPoint": "Rua de Xabregas 2, 1900-277 Lisboa",
+                "electronicMailAddress": "NA"
+              },
+              "phone": {
+                "number": "NA"
               }
-             }],
-            "hasMetadata": {
-                "href": "https://github.com/opengeospatial/developer-events/wiki/Arts-and-Nerds",
-            "rel": "describedby"
-            },
-            "validFrom": "2025-04-25T09:00:00+01:00", 
-            "validTo": "2025-04-09T17:00:00+01:00", 
-            "hasPayload":{
-                "usesSchema": [{
-                    "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
-                    "rel": "describedby"
-                }],
-                "onlineResources": [{
-                    "description": "Website about organisation",
-                    "linkage": "https://arts-nerds.org/"
-                }],
-                "locationInfo": [{
-                    "address": {
-                    "country": "Portugal",
-                    "deliveryPoint": "Rua de Xabregas 2, 1900-277 Lisboa",
-                    "electronicMailAddress": "NA"
-                    },
-                    "phone": {
-                    "number": "NA"
-                    }
-                }]
-                  }
-                 }
-                },
-                {
-                    "type": "Feature",
-                    "geometry": {
-                     "type": "Point",
-                     "coordinates": [-102.2919494,21.8515243]
-                    },
-                    "id": "3",
-                    "properties": {
-                    "name": {
-                     "name": "Centre of Data for Public Good"
-                    },
-                    "contactInfo": [{
-                      "role": "owner",
-                      "party": {
-                       "contactInfo": {
-                        "OnlineResource": "https://dataforpublicgood.org.in/"
-                       },
-                       "name": "Centre of Data for Public Good"
-                      }
-                     }],
-                    "hasMetadata": {
-                        "href": "https://github.com/opengeospatial/developer-events/wiki/Centre-of-Data-for-Public-Good",
-                    "rel": "describedby"
-                    },
-                    "validFrom": "2025-04-25T09:00:00+01:00", 
-                    "validTo": "2025-04-09T17:00:00+01:00",
-                    "hasPayload":{
-                        "usesSchema": [{
-                            "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
-                            "rel": "describedby"
-                        }],
-                        "onlineResources": [{
-                            "description": "Website about organisation",
-                            "linkage": "https://dataforpublicgood.org.in/"
-                        }],
-                        "locationInfo": [{
-                            "address": {
-                            "country": "India",
-                            "deliveryPoint": "Ground Floor, Entrepreneurship Centre, Entrepreneurship Centre Road, Bengaluru, Indian Institute of Science, Karnataka 560012",
-                            "electronicMailAddress": "support@cdpg.org.in"
-                            },
-                            "phone": {
-                            "number": "NA"
-                            }
-                        }]
-                          }
-                         }
-                        },
-                {
-                    "type": "Feature",
-                    "geometry": {
-                     "type": "Point",
-                     "coordinates": [1.9556214,41.5362624]
-                    },
-                    "id": "2",
-                    "properties": {
-                    "name": {
-                     "name": "Centre of Data for Public Good"
-                    },
-                    "contactInfo": [{
-                      "role": "owner",
-                      "party": {
-                       "contactInfo": {
-                        "OnlineResource": "https://dataforpublicgood.org.in/"
-                       },
-                       "name": "Centre of Data for Public Good"
-                      }
-                     }],
-                    "hasMetadata": {
-                        "href": "https://github.com/opengeospatial/developer-events/wiki/Centre-of-Data-for-Public-Good",
-                    "rel": "describedby"
-                    },
-                    "validFrom": "2025-04-25T09:00:00+01:00", 
-                    "validTo": "2025-04-09T17:00:00+01:00",
-                    "hasPayload":{
-                        "usesSchema": [{
-                            "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
-                            "rel": "describedby"
-                        }],
-                        "onlineResources": [{
-                            "description": "Website about organisation",
-                            "linkage": "https://dataforpublicgood.org.in/"
-                        }],
-                        "locationInfo": [{
-                            "address": {
-                            "country": "India",
-                            "deliveryPoint": "Ground Floor, Entrepreneurship Centre, Entrepreneurship Centre Road, Bengaluru, Indian Institute of Science, Karnataka 560012",
-                            "electronicMailAddress": "support@cdpg.org.in"
-                            },
-                            "phone": {
-                            "number": "NA"
-                            }
-                        }]
-                          }
-                         }
-                        }
-
-
-
-
-    ]
-  }
-
-
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5632992,
+          13.0170646
+        ]
+      },
+      "id": "2",
+      "properties": {
+        "name": {
+          "name": "Centre of Data for Public Good"
+        },
+        "contactInfo": [
+          {
+            "role": "owner",
+            "party": {
+              "contactInfo": {
+                "OnlineResource": "https://dataforpublicgood.org.in/"
+              },
+              "name": "Centre of Data for Public Good"
+            }
+          }
+        ],
+        "hasMetadata": {
+          "href": "https://github.com/opengeospatial/developer-events/wiki/Centre-of-Data-for-Public-Good",
+          "rel": "describedby"
+        },
+        "validFrom": "2025-04-25T09:00:00+01:00",
+        "validTo": "2025-04-09T17:00:00+01:00",
+        "hasPayload": {
+          "usesSchema": [
+            {
+              "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
+              "rel": "describedby"
+            }
+          ],
+          "onlineResources": [
+            {
+              "description": "Website about organisation",
+              "linkage": "https://dataforpublicgood.org.in/"
+            }
+          ],
+          "locationInfo": [
+            {
+              "address": {
+                "country": "India",
+                "deliveryPoint": "Ground Floor, Entrepreneurship Centre, Entrepreneurship Centre Road, Bengaluru, Indian Institute of Science, Karnataka 560012",
+                "electronicMailAddress": "support@cdpg.org.in"
+              },
+              "phone": {
+                "number": "NA"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7625478,
+          35.6757769
+        ]
+      },
+      "id": "3",
+      "properties": {
+        "name": {
+          "name": "Tokyo Innovation Base"
+        },
+        "contactInfo": [
+          {
+            "role": "owner",
+            "party": {
+              "contactInfo": {
+                "OnlineResource": "https://tib.metro.tokyo.lg.jp/"
+              },
+              "name": "Tokyo Innovation Base"
+            }
+          }
+        ],
+        "hasMetadata": {
+          "href": "https://github.com/opengeospatial/developer-events/wiki/Tokyo-Innovation-Base",
+          "rel": "describedby"
+        },
+        "validFrom": "2025-05-24T09:00:00+09:00",
+        "validTo": "2025-05-25T17:00:00+09:00",
+        "hasPayload": {
+          "usesSchema": [
+            {
+              "href": "https://genpoijson.org/schema/publicationpoi.json",
+              "rel": "describedby"
+            }
+          ],
+          "onlineResources": [
+            {
+              "description": "Website about organisation",
+              "linkage": "https://tib.metro.tokyo.lg.jp/"
+            }
+          ],
+          "locationInfo": [
+            {
+              "address": {
+                "country": "Japan",
+                "deliveryPoint": "〒100-0005 Tokyo, Chiyoda City, Marunouchi, 3 Chome−8−3 2F SusHi Tech Square"
+              },
+              "phone": {
+                "number": "NA"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3648444,
+          51.9465817
+        ]
+      },
+      "id": "4",
+      "properties": {
+        "name": {
+          "name": "VONK Innovation Center"
+        },
+        "contactInfo": [
+          {
+            "role": "owner",
+            "party": {
+              "contactInfo": {
+                "OnlineResource": "https://www.vonkrotterdam.nl/"
+              },
+              "name": "VONK innovatiecentrum"
+            }
+          }
+        ],
+        "hasMetadata": {
+          "href": "https://github.com/opengeospatial/developer-events/wiki/Vonk-Innovation-Center",
+          "rel": "describedby"
+        },
+        "validFrom": "2025-07-22T09:00:00+02:00",
+        "validTo": "2025-10-22T17:00:00+02:00",
+        "hasPayload": {
+          "usesSchema": [
+            {
+              "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
+              "rel": "describedby"
+            }
+          ],
+          "onlineResources": [
+            {
+              "description": "Website about organisation",
+              "linkage": "https://www.vonkrotterdam.nl/"
+            }
+          ],
+          "locationInfo": [
+            {
+              "address": {
+                "country": "Netherlands",
+                "deliveryPoint": "Het Timmerhuis, Halvemaanpassage 90, 3011 DL Rotterdam, Nederland"
+              },
+              "phone": {
+                "number": "NA"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.0827372,
+          40.5591345
+        ]
+      },
+      "id": "5",
+      "properties": {
+        "name": {
+          "name": "USGS Science Center"
+        },
+        "contactInfo": [
+          {
+            "role": "owner",
+            "party": {
+              "contactInfo": {
+                "OnlineResource": "https://www.usgs.gov/centers/fort-collins-science-center/connect/locations"
+              },
+              "name": "Fort Collins Science Center "
+            }
+          }
+        ],
+        "hasMetadata": {
+          "href": "https://github.com/opengeospatial/developer-events/wiki/USGS-Science-Center",
+          "rel": "describedby"
+        },
+        "validFrom": "2026-01-29T09:00:00-07:00",
+        "validTo": "2026-01-29T17:00:00-07:00",
+        "hasPayload": {
+          "usesSchema": [
+            {
+              "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
+              "rel": "describedby"
+            }
+          ],
+          "onlineResources": [
+            {
+              "description": "Website about organisation",
+              "linkage": "https://www.usgs.gov/"
+            }
+          ],
+          "locationInfo": [
+            {
+              "address": {
+                "country": "United States of America",
+                "deliveryPoint": "2150 Centre Avenue, Bldg C,Fort Collins, CO 80526, US"
+              },
+              "phone": {
+                "number": "NA"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
