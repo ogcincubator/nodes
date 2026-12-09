@@ -293,6 +293,64 @@
           ]
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3008037,
+          50.0597688
+        ]
+      },
+      "id": "6",
+      "properties": {
+        "name": {
+          "name": "TBD"
+        },
+        "contactInfo": [
+          {
+            "role": "owner",
+            "party": {
+              "contactInfo": {
+                "OnlineResource": "https://www.usgs.gov/centers/fort-collins-science-center/connect/locations"
+              },
+              "name": "Fort Collins Science Center "
+            }
+          }
+        ],
+        "hasMetadata": {
+          "href": "",
+          "rel": "describedby"
+        },
+        "validFrom": "2027-02-08T09:00:00-07:00",
+        "validTo": "2027-02-10T17:00:00-07:00",
+        "hasPayload": {
+          "usesSchema": [
+            {
+              "href": "https://raw.githubusercontent.com/ogcincubator/nodes/refs/heads/main/src/poi.json",
+              "rel": "describedby"
+            }
+          ],
+          "onlineResources": [
+            {
+              "description": "Website about organisation",
+              "linkage": "https://www.usgs.gov/"
+            }
+          ],
+          "locationInfo": [
+            {
+              "address": {
+                "country": "Czech Republic",
+                "deliveryPoint": "Prague"
+              },
+              "phone": {
+                "number": "NA"
+              }
+            }
+          ]
+        }
+      }
     }
   ]
 }
